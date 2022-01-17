@@ -1,12 +1,8 @@
-
-# Welcome!
-
 Welcome to the lab wiki page! Here you will find howtos and common practices to help you set up your machines and manage your projects.
 
 
-     🚀 This is a collaborative page. Please add any piece
-     of advice, FAQ, issue, solution you might have
-     encountered.
+     🚀 This is a collaborative page. Please add any piece of advice, FAQ, issue, solution 
+        you might have encountered.
 
 ## Getting started
 
