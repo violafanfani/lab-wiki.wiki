@@ -49,7 +49,7 @@ For each project we usually have:
 
 As a general rule the data is kept in long term storage solutions (S3), while all the code an text is version controlled on github. 
 
-
+If you are already familiar with the project structure, you can check what a typical set-up and working workflow looks like [[here|Science-project-workflow]] 
 
 ## Project organization (1,2,3)
 
