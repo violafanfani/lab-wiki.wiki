@@ -24,5 +24,5 @@ For
 ## Reproducibility
 
 In the 
-[reproducibility](./Reproducibility.md) page you will find recommendation and tips on how to manage your data and code in order to make your analysis reproducible by yourself and others. 
+[[Reproducibility|Reproducibility]] page you will find recommendation and tips on how to manage your data and code in order to make your analysis reproducible by yourself and others. 
 
