@@ -1,9 +1,12 @@
+
 # Welcome!
 
 Welcome to the lab wiki page! Here you will find howtos and common practices to help you set up your machines and manage your projects.
 
 
-     🚀 This is a collaborative page. Please add any piece of advice, FAQ, issue, solution you might have encountered.
+     🚀 This is a collaborative page. Please add any piece
+     of advice, FAQ, issue, solution you might have
+     encountered.
 
 ## Getting started
 
@@ -18,13 +21,12 @@ The [QuackenbushLab](https://github.com/QuackenbushLab) uses github :octocat: to
 
 If you are not familiar with it, go on [GitHub](https://github.com), create an account, and follow the great [documentation](https://docs.github.com/en/get-started) provided by github.
 
-### Manage a project
-
-
-
-
-[cookiecutters](./manage-a-project.md) 
-
 ### Work with AWS
 
+For 
+
+## Reproducibility
+
+In the 
+[reproducibility](./Reproducibility.md) page you will find recommendation and tips on how to manage your data and code in order to make your analysis reproducible by yourself and others. 
 
