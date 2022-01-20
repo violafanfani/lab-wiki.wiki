@@ -49,7 +49,26 @@ For each project we usually have:
 
 As a general rule the data is kept in long term storage solutions (S3), while all the code an text is version controlled on github. 
 
-If you are already familiar with the project structure, you can check what a typical set-up and working workflow looks like [[here|Science-project-workflow]] 
+- **[1,2,3]** We propose that you organise you project (the data and general code and reports) according to a fixed and recurrent structure. This will make easier to find and reuse your work for you, your collaborators, and the people who try to reproduce it. To streamline this process we have created a cookiecutter that allows to quickly setup a new project folder that automatically syncs the code with github.
+
+    :link: :airplane: Check out the  [[Science project workflow|Science-project-workflow]] page for the details.
+
+- **[4]** Often, the ultimate goal of a project is to  contribute to the zoo with a novel animal. Each animal implements the core method that is being developed. Check out the contribution page on the netzoo website. 
+
+- **[5]** Each project 
+
+
+
+## Typical workflow
+
+
+
+
+
+
+
+
+<!-- 
 
 ## Project organization (1,2,3)
 
@@ -131,7 +150,4 @@ You are invited to contribute to the zoo with a novel animal. Check out the cont
 
 ## Analysis code (5)
 
-
-
-## Typical workflow
-
+ -->
