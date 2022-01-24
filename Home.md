@@ -19,7 +19,7 @@ If you are not familiar with it, go on [GitHub](https://github.com), create an a
 
 ### Work with AWS
 
-For 
+A quick and reproducible way to use the zoo tools on AWS is to use conda to install netzoo on an Amazon machine instance (AMI).
 
 ## Reproducibility
 
