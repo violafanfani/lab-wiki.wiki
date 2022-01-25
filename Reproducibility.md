@@ -44,7 +44,7 @@ For each project we usually have:
 2. __Spare bits of code__: exploratory analyses, notebooks, final figures adapted for a journal...
 3. __Documentation__: reports, logbooks, changelogs...
 4. __Method code__: e.g. a new animal for the zoo
-5. __Analysis code__: all the steps from preprocessing to final visualisation that make up the analysis workflows of the project.
+5. __Analysis code__: all the steps from preprocessing to final visualization that make up the analysis workflows of the project.
 
 
 As a general rule the data is kept in long term storage solutions (S3), while all the code an text is version controlled on github. 
@@ -55,7 +55,9 @@ As a general rule the data is kept in long term storage solutions (S3), while al
 
 - **[4]** Often, the ultimate goal of a project is to  contribute to the zoo with a novel animal. Each animal implements the core method that is being developed. Check out the contribution page on the netzoo website. 
 
-- **[5]** Each project 
+- **[5]** Each project consists of many analysis steps, from preprocessing, to core methods to postprocessing and characterization of the results. Workflow management tools (nextflow or snakemake) allow to define a processing pipeline that includes all the steps of the analysis and allows reproducibility in one click. We have created a nextflow cookiecutter, that sets up all the folders and basic configurations needed to run a workflow.
+
+    :link: :airplane: Check out the [[Pipelines|Pipelines]] page for more details. 
 
 
 
