@@ -20,8 +20,9 @@ Also, if you learn better by examples, you can check out the huge [nf-core](http
 The [cookiecutter](https://github.com/violafanfani/cookiecutter-workflow-nextflow) build a nextflow workflow basic folder, with all the basic files and folders you need. 
 
 ├── bin
-|   ├── analysis.py
+|   ├── analysis.py 
     └── plot.py
+
 ├── modules
     └── post.nf
 ├── conf
