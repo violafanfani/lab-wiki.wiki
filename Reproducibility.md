@@ -36,10 +36,21 @@ We have created cookiecutters that generate project folders with the structure a
 - Project cookiecutter
 - Workflow
 
+:warning: Before using the lab cookiecutters, please install gh and login into it. This will allow cookiecutter to directly create the github repo.
+
+1. Install gh and follow instructions on the terminal to add it 
+```{shell}
+brew install gh 
+```
+
+2. Autenticate in your github account
+```{shell}
+gh auth login
+```
 
 ## Science projects
 
-For each project we usually have:
+For each project, that we can think of as the set of analysis we do for a paper, we usually have:
 1. __Data__: raw, processed data, results
 2. __Spare bits of code__: exploratory analyses, notebooks, final figures adapted for a journal...
 3. __Documentation__: reports, logbooks, changelogs...
@@ -49,15 +60,19 @@ For each project we usually have:
 
 As a general rule the data is kept in long term storage solutions (S3), while all the code an text is version controlled on github. 
 
-- **[1,2,3]** We propose that you organise you project (the data and general code and reports) according to a fixed and recurrent structure. This will make easier to find and reuse your work for you, your collaborators, and the people who try to reproduce it. To streamline this process we have created a cookiecutter that allows to quickly setup a new project folder that automatically syncs the code with github.
+- **[1,2,3]** **Project structure**. We propose that you organise you project (the data and general code and reports) according to a fixed and recurrent structure. This will make easier to find and reuse your work for you, your collaborators, and the people who try to reproduce it. To streamline this process we have created a cookiecutter that allows to quickly setup a new project folder that automatically syncs the code with github.
 
     :link: :airplane: Check out the  [[Science project workflow|Science-project-workflow]] page for the details.
 
-- **[4]** Often, the ultimate goal of a project is to  contribute to the zoo with a novel animal. Each animal implements the core method that is being developed. Check out the contribution page on the netzoo website. 
+- **[4]** **Method implementation**. Often, the ultimate goal of a project is to  contribute to the zoo with a novel animal. Each animal implements the core method that is being developed. Check out the contribution page on the netzoo website. 
 
-- **[5]** Each project 
+- **[5]** **Workflow management systems** such as [nextflow](https://www.nextflow.io/) and [snakemake](https://snakemake.readthedocs.io/en/stable/) allow to build robust analysis pipelines. 
 
+    This software allows to specify a series of computational steps, self contained and in theory independent from the input data, that allow to run an entire pipeline in 'one click'. Most importantly the whole analysis can be versioned with github, and by knowing the input dataset and the parameters (all metadata and configurations can be stored as text files) the analysis is completely reproducible.    
 
+    To streamline this process we have created a cookiecutter that allows to quickly setup a nextflow pipeline.
+
+    :link: :airplane: Check out the  [[Nextflow|Nextflow-pipelines]] page for the details.
 
 ## Typical workflow
 
