@@ -55,7 +55,7 @@ For each project, that we can think of as the set of analysis we do for a paper,
 2. __Spare bits of code__: exploratory analyses, notebooks, final figures adapted for a journal...
 3. __Documentation__: reports, logbooks, changelogs...
 4. __Method code__: e.g. a new animal for the zoo
-5. __Analysis code__: all the steps from preprocessing to final visualisation that make up the analysis workflows of the project.
+5. __Analysis code__: all the steps from preprocessing to final visualization that make up the analysis workflows of the project.
 
 
 As a general rule the data is kept in long term storage solutions (S3), while all the code an text is version controlled on github. 
@@ -68,7 +68,9 @@ As a general rule the data is kept in long term storage solutions (S3), while al
 
 - **[5]** **Workflow management systems** such as [nextflow](https://www.nextflow.io/) and [snakemake](https://snakemake.readthedocs.io/en/stable/) allow to build robust analysis pipelines. 
 
-    This software allows to specify a series of computational steps, self contained and in theory independent from the input data, that allow to run an entire pipeline in 'one click'. Most importantly the whole analysis can be versioned with github, and by knowing the input dataset and the parameters (all metadata and configurations can be stored as text files) the analysis is completely reproducible.    
+- **[5]** Each project consists of many analysis steps, from preprocessing, to core methods to postprocessing and characterization of the results. Workflow management tools (nextflow or snakemake) allow to define a processing pipeline that includes all the steps of the analysis and allows reproducibility in one click. We have created a nextflow cookiecutter, that sets up all the folders and basic configurations needed to run a workflow.
+
+    :link: :airplane: Check out the [[Pipelines|Pipelines]] page for more details. 
 
     To streamline this process we have created a cookiecutter that allows to quickly setup a nextflow pipeline.
 

@@ -80,9 +80,56 @@ At this point wou will be working in the base environment. You can install packa
  For MAC M1 computers: only conda-forge has compiled the packages for silicon chips, we recommend you install miniconda under emulation or use docker containers.
 
 
-## Set up conda on a AWS instance
+## Set up Conda and Mamba on a AWS instance
 
+Start a new instance of a 64-bit Linux machine (Linux x86_64) with at least 8 gb of memory.
 
+Once connected to the instance, install Conda via Miniconda with the following code:
+
+```
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda.sh
+bash miniconda.sh
+```
+
+Log out of the instance and log back in to restart Conda. Then, install Mamba using Conda with:
+
+```
+conda install mamba -n base -c conda-forge
+```
+### Use Conda to reproducibly install and run ```netzoor``` on an AWS instance
+
+Create an environment file using a text editor of your choice (you may need to install this on the AMI). Call this file 
+```netzoo_env.yml``` and include in it:
+
+```
+name: netzoo_env
+channels:
+  - netzoo
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - pip=21.3.1=pyhd8ed1ab_0
+  - python=3.10.0=h62f1059_3_cpython
+  - r-base=4.1.1=hde4fec0_2
+  - r-essentials=4.1=r41hd8ed1ab_2002
+  - readline=8.1=h27cfd23_0
+  - r-netzoor
+```
+
+Use Mamba to create a Conda environment from the ```.yml``` file:
+
+```
+mamba env create -f netzoo_env.yml
+```
+
+Finally, activate the Conda environment:
+
+```
+conda activate netzoo_env
+```
+
+Now you should be able to successfully use ```netzoor``` on your AMI.
 
 ## Example environments
 
