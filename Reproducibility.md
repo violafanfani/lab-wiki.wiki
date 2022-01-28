@@ -72,7 +72,3 @@ As a general rule the data is kept in long term storage solutions (S3), while al
 
     :link: :airplane: Check out the [[Pipelines|Pipelines]] page for more details. 
 
-    To streamline this process we have created a cookiecutter that allows to quickly setup a nextflow pipeline.
-
-    :link: :airplane: Check out the  [[Pipelines|Pipelines]] page for the details.
-
